@@ -20,15 +20,19 @@ Or fleeing by using the ![billede](https://github.com/dowonut/tower/assets/72261
 ## with buttons (easier but slower)
 
 After engaging in combat you first choose what enemy you want to attack 
+
 ![billede](https://github.com/dowonut/tower/assets/72261569/d7021a4c-0bf2-4284-b3cb-d5b8dcfe06a4)
 
 then you choose if you want to attack, use magic or something else other
+
 ![billede](https://github.com/dowonut/tower/assets/72261569/4e0f5662-5d50-4a77-88ae-43f256798c93)
 
 if you press attack you will be able to choose between your attack and attack
+
 ![billede](https://github.com/dowonut/tower/assets/72261569/7b9d0a77-74a9-4d51-ab80-3ace17c97c1f)
 
 then the outcome of that action will occur
+
 ![billede](https://github.com/dowonut/tower/assets/72261569/3a303a68-f370-48a4-aada-c8e492bc5e8e)
 
 Then you repeat until you are done
@@ -49,7 +53,18 @@ This is the same as
 - clicking the _**chop**_ button
 
 
-# Loosing
+
+# winning and Loosing
+## winning 
+
+When all enemies are dead you win, ***wow***
+
+You will get some xp and loot depending on the amount, type and strength of enemies
+
+![billede](https://github.com/dowonut/tower/assets/72261569/ca8f05e8-f164-4065-af0e-86bde08574d0)
+
+
+## loosing
 When you loose an encounter you will **loose 50%** of your currently held money, get sendt back to the **slime fields** and be greeted by 
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/8248c960-b6b6-40e6-bc04-11fe787031bf)
