@@ -10,3 +10,7 @@ What loot and enemies that are in your current regoin can be found with the regi
 
 ## combat
 Read more about combat here[Link to combat](https://github.com/dowonut/tower/wiki/Combat)
+
+
+# Enemies
+Each area has a type of enemy that varies somewhat.
