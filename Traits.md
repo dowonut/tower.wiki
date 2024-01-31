@@ -1,12 +1,7 @@
 # Traits
 There are 4 traits in the game
-Strength
 
-Defense
-
-Arcane
-
-Vitality
+``Strength, Defense, Arcane, Vitality``
 
 
 **ALL stats are multiplicative**
@@ -19,6 +14,7 @@ formular 1*1.01<sup>x</sup> where is is level of trait
 |  100 | 270,5% |
 
 
+
 ### Strength
 
 ### Defense
@@ -26,5 +22,6 @@ formular 1*1.01<sup>x</sup> where is is level of trait
 ### Arcane
 
 ### Vitality
+
 
 # Formulars n'stuff
