@@ -9,4 +9,4 @@ What loot and enemies that are in your current regoin can be found with the regi
 ![billede](https://github.com/dowonut/tower/assets/72261569/1a6533ff-f17f-4389-b338-a63cb58a1812)
 
 ## combat
-[Link to combat](Combat.md)
+[Link to combat](https://github.com/dowonut/tower/wiki/Combat)
