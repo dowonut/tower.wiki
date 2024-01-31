@@ -57,21 +57,6 @@ This is the same as
 
 When you fight you have to think about your stats and attack type 
 
-## Dealing damage / Attacking
-The diffrent type of attack are 
-- |❙| = single target
-- ❙|❙ = adjacent targets
-- |❙❙| or |❙❙❙| or |❙❙❙❙| or |❙❙❙❙❙| = all targets
-
-And the power of an attack i quite easy to see its the % value standing in the attack
-
-![billede](https://github.com/dowonut/tower/assets/72261569/1bc79407-8d28-485a-b879-3d7c2026136b) So this attack will use 50% of your ATK to damage 1 enemie.
-
-and
-
-![billede](https://github.com/dowonut/tower/assets/72261569/1de8d88d-ded6-45e7-9c3d-c238fe639c1f)
-will attack the main target for 30% ATK and then all targets for 10% ATK
-
 ## Taking damage / Defence
 The amount of damage you take i based on the enemies ATK and your RES.
 
@@ -88,6 +73,28 @@ That means that when your RES is 1000 you take 50% damage
 |   100 | 91%     | $\frac{10}{11}$     | $\frac{1000}{1100}$   |
 |  1000 | 50%     | $\frac{1}{2}$       | $\frac{1000}{2000}$   |
 | 10000 | 9%      | $\frac{1}{11}$      | $\frac{1000}{10000}$  |
+
+
+## Dealing damage / Attacking
+The diffrent type of attack are 
+- |❙| = single target
+- ❙|❙ = adjacent targets
+- |❙❙| or |❙❙❙| or |❙❙❙❙| or |❙❙❙❙❙| = all targets
+
+And the power of an attack i quite easy to see its the % value standing in the attack
+
+![billede](https://github.com/dowonut/tower/assets/72261569/1bc79407-8d28-485a-b879-3d7c2026136b) So this attack will use 50% of your ATK to damage 1 enemie.
+
+and
+
+![billede](https://github.com/dowonut/tower/assets/72261569/1de8d88d-ded6-45e7-9c3d-c238fe639c1f)
+will attack the main target for 30% ATK and then all targets for 10% ATK
+
+If that was it it would be to eazy. So enemie have RES too
+
+
+
+
 
 
 # Winning and Loosing
