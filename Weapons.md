@@ -12,7 +12,7 @@ you can see the stat boost at the level of the Weapons
 
 # Formulars n'stuff
 
-For the different Weapons, the bonuses they give are can be found the following formulars. With X being weapon level.
+For the different Weapons, the bonuses they give are can be found the following formulars. With X being weapon level. And Factor being "stars".
 
 - Weapon<sub>ATK</sub>$(x) = (x \times 5 + x^{1.8}) \times 0.2 \times factor$
 
