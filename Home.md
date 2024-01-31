@@ -30,10 +30,7 @@ you begin by using -begin
 
 You should explore, and after exploring, either by using the button or writing ***-explore (-e)***
 
-
-
-<!--![billede](https://github.com/dowonut/tower/assets/72261569/d5e357dc-4860-4829-8a6e-3d432e70078d) -->
-<!--![billede](https://github.com/dowonut/tower/assets/72261569/8635412a-f10d-4d6d-9cbb-0779c1d9324c) -->
+![billede](https://github.com/dowonut/tower/assets/72261569/8635412a-f10d-4d6d-9cbb-0779c1d9324c) 
 
 You will unlock 
 ***Inventory, region, floor, travel*** commands
