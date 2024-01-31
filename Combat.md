@@ -1,12 +1,52 @@
 # welcome to the Combat wiki page
-## starting out
-Combat in Tower is started by, pressing the " _**Enter combat**_ " button after exploring.
-current there is no command for entering combat, sad times i know.
+## starting out 
+You level up and get loot from fighting. Though loot can be obtained from exploring it you can not get XP.
 
-Or fleeing by " _**Flee**_ " button 
+Combat in Tower is started by, pressing the ![billede](https://github.com/dowonut/tower/assets/72261569/03a64da7-d6ae-4489-9a66-bffac2dfcddc) button after exploring. 
 
-## Combat itself
-After engaging in combat you can choose to what attack to use on the enemy you want.
+Current there is no command for entering combat, sad times i know.
 
-fx. with the axe i can use _**-a chop 1**_ to attack the first enemy with the chop attack
+Or fleeing by using the ![billede](https://github.com/dowonut/tower/assets/72261569/7d25bfdb-92d0-4318-9150-432453baccdd) button 
+
+
+***
+
+### things you can and can't do in combat
+You can 
+* fight
+* flee
+
+You can't
+* travel
+* buy / sell stuff
+
+
+# Combat itself
+## with buttons (easier but slower)
+After engaging in combat you first choose what enemy you want to attack 
+![billede](https://github.com/dowonut/tower/assets/72261569/d7021a4c-0bf2-4284-b3cb-d5b8dcfe06a4)
+
+then you choose if you want to attack, use magic or something else other
+![billede](https://github.com/dowonut/tower/assets/72261569/4e0f5662-5d50-4a77-88ae-43f256798c93)
+
+if you press attack you will be able to choose between your attack and attack
+![billede](https://github.com/dowonut/tower/assets/72261569/7b9d0a77-74a9-4d51-ab80-3ace17c97c1f)
+
+then the outcome of that action will occur
+![billede](https://github.com/dowonut/tower/assets/72261569/3a303a68-f370-48a4-aada-c8e492bc5e8e)
+
+## with commands (bit harder but fast)
+Combat using commands is way faster as you dont have to wait for the UI to update, but you have to know the names of your attacks.
+
+So i can 
+fx. with the axe i can use _**-a chop 1**_ to attack the first enemy with the chop attack.
+
+
+![billede](https://github.com/dowonut/tower/assets/72261569/0924ab00-e5cd-4e5f-bcfd-d39a409cab82)
+
+
+# Loosing
+When you loose an encounter you will **loose 50%** of your currently held money, get sendt back to the **slime fields** and be greeted by 
+![billede](https://github.com/dowonut/tower/assets/72261569/8248c960-b6b6-40e6-bc04-11fe787031bf)
+
 
