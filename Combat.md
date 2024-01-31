@@ -55,8 +55,9 @@ This is the same as
 
 # Combat more info
 
-When you fight you have to think about your stats and attack type
+When you fight you have to think about your stats and attack type 
 
+## Dealing damage / Attacking
 The diffrent type of attack are 
 - |❙| = single target
 - ❙|❙ = adjacent targets
@@ -64,12 +65,29 @@ The diffrent type of attack are
 
 And the power of an attack i quite easy to see its the % value standing in the attack
 
-![billede](https://github.com/dowonut/tower/assets/72261569/1bc79407-8d28-485a-b879-3d7c2026136b) So this attack will use 50% of your ATK to damage 1 target.
+![billede](https://github.com/dowonut/tower/assets/72261569/1bc79407-8d28-485a-b879-3d7c2026136b) So this attack will use 50% of your ATK to damage 1 enemie.
 
 and
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/1de8d88d-ded6-45e7-9c3d-c238fe639c1f)
 will attack the main target for 30% ATK and then all targets for 10% ATK
+
+## Taking damage / Defence
+The amount of damage you take i based on the enemies ATK and your RES.
+
+The damage you take is $enemydamage \times defencemult$
+where defencemult is $1 - \frac{RES}{RES+1000}$.
+
+That means that when your RES is 1000 you take 50% damage
+
+|   RES | Damage% | damage frac         |
+| ----: | ------- | ------------------- |
+|     0 | 100%    | $\frac{1}{1}$       |
+|     1 | 100%    | $\frac{1000}{1001}$ |
+|    10 | 99%     | $\frac{100}{101}$   |
+|   100 | 91%     | $\frac{10}{11}$     |
+|  1000 | 50%     | $\frac{1}{2}$       |
+| 10000 | 9%      | $\frac{1}{11}$      |
 
 
 # Winning and Loosing
@@ -82,12 +100,13 @@ You will get some xp and loot depending on the amount, type and strength of enem
 ![billede](https://github.com/dowonut/tower/assets/72261569/ca8f05e8-f164-4065-af0e-86bde08574d0)
 
 
-## loosing
+## Loosing
 When you loose an encounter you will **loose 50%** of your currently held money, get sendt back to the **slime fields** and be greeted by 
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/8248c960-b6b6-40e6-bc04-11fe787031bf)
 
-# things you can and can't do in combat
+
+# Things you can and can't do in combat
 You can 
 * fight
 * flee
