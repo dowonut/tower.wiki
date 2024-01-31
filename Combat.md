@@ -17,7 +17,7 @@ Short form.
 - repeat until win or loss
 
 
-# with buttons (easier but slower)
+## with buttons (easier but slower)
 After engaging in combat you first choose what enemy you want to attack 
 ![billede](https://github.com/dowonut/tower/assets/72261569/d7021a4c-0bf2-4284-b3cb-d5b8dcfe06a4)
 
