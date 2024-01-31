@@ -1,0 +1,3 @@
+Tower, the discord roguelike, is created and maintained mainly by Linus(discord: dwonut) who started the project as a small freetime hobby which grew to be a good excuse to not do any work in his programming studies during school time.
+The game have gone through many changes in its life time. The current tower is the first iteration that uses enemy and player sprites. In earlier versions there was no trait specializations only levels and eqiupment that could enhance the player. Back at that time the game was called ascension. The name tower also stems from the original idea for the game. A game where the plot revolved around ascending the floors of the tower, which also was the original name. 
+   The naming order was as follows: Tower, Ascension, Tower.
