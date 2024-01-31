@@ -13,15 +13,7 @@ formular 1*1.01<sup>x</sup> where is is level of trait
 |   10 | 10,4%  |
 |  100 | 270,5% |
 
-
-
-### Strength
-
-### Defense
-
-### Arcane
-
-### Vitality
+#Stats
 
 
 # Formulars n'stuff
