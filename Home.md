@@ -3,12 +3,12 @@
 Here you will learn about Tower :)
 
 
-## Quick start guide
+# Quick start guide
 Hello and welcome to the quick start guide 
 
 First of all, use the ***-help*** command if you are ever in doubt
 
-### Commands
+## Commands
 Tower is played mostly with commands in the chat, so you better get familiar with them.
 
 All commands starts with "   -   " and most commands (all?) have a short form
@@ -22,7 +22,7 @@ Ill be using full and short form commands in this guide written like "command (s
 
 
 
-### What to do
+## What to do
 
 you begin by using -begin
 
