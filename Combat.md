@@ -51,6 +51,7 @@ This is the same as
 
 # Loosing
 When you loose an encounter you will **loose 50%** of your currently held money, get sendt back to the **slime fields** and be greeted by 
+
 ![billede](https://github.com/dowonut/tower/assets/72261569/8248c960-b6b6-40e6-bc04-11fe787031bf)
 
 
