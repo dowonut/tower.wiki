@@ -40,23 +40,23 @@ You will unlock
 Do some more exploring and fight some small slimes.
 The first time you enter combat you will unlock ***-attack (-a), -flee (-f), -enemyinfo (-ei), -status (-st)***
 
-if you want a detailed info about combat go to
+if you want a detailed info about combat go to [combat itself](https://github.com/dowonut/tower/wiki/Combat#combat-itself)
 
-You should then travel to the village and explore there until you find some "merchants" ***-travel village (-t v)*** and ***-explore (-e)***
+- You should then travel to the village and explore there until you find some "merchants" ***-travel village (-t v)*** and ***-explore (-e)***
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/67d0249a-dfaa-43aa-9367-0f0a0e4de4f1)
 ![billede](https://github.com/dowonut/tower/assets/72261569/65574f84-772a-4814-aac8-0130f1cf4494)
 
-When you find a your first merchant you will unlock the ***-merchants (-m)*** command, this should also unlock ***-sell (-se)*** and ***-buy (-b)***
+- When you find a your first merchant you will unlock the ***-merchants (-m)*** command, this should also unlock ***-sell (-se)*** and ***-buy (-b)***
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/15225407-dd5f-4f9f-8f27-4a5ca99754e5)
 
-You should explore until you find the Jimmy the blacksmith. There you will be able to buy weapons.
+- You should explore until you find the Jimmy the blacksmith. There you will be able to buy weapons.
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/61507866-0ff1-402e-82de-cfe1462a6e70)
 
 
-But whats this? you have no money?
+- But whats this? you have no money?
 Well good thing we have the ***-sell (-s)*** command
 
 Just explore and sell stuff until you have **10** mark, and then buy a weapon. ***-Sell leather all (-se leather a)***
@@ -67,6 +67,10 @@ This will also unlock some new commands ***skills (-sk), -traits (-tr), -equipme
 
 But we needed to see what we can sell, not how much gold we have, so use ***-inventory (-i)*** to see what you have
 
+If you dont have 10 gold its back to exploring and killing.
+
+you will also level up and get "trait points"?
+if you want more info about that go to the [traits wiki](https://github.com/dowonut/tower/wiki/Traits)
 
 When you have a weapon go back to and destroy those slimes. 
 Keep in mind you can only buy stuff at safe areas.
