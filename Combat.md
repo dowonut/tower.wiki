@@ -53,7 +53,7 @@ This is the same as
 - clicking the _**chop**_ button
 
 
-# Combat more info
+# More info about combat 
 
 When you fight you have to think about your stats and attack type 
 
