@@ -78,3 +78,4 @@ You can
 You can't
 * travel
 * buy / sell stuff
+* eat
