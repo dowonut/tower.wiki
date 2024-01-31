@@ -1,5 +1,6 @@
 # Quick info
-Stats are the main way combat is calculated in this game. traits are bonuses to said stats
+> [!IMPORTANT]
+> Stats are the main way combat is calculated in this game. traits are bonuses to said stats</p>
 
 
 # Stats
