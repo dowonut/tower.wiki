@@ -2,22 +2,23 @@
 ## starting out 
 You level up and get loot from fighting. Though loot can be obtained from exploring it you can not get XP.
 
+What enemies you can fight in your current region can be seen with the _**-region**_ command
+
 Combat in Tower is started by, pressing the ![billede](https://github.com/dowonut/tower/assets/72261569/03a64da7-d6ae-4489-9a66-bffac2dfcddc) button after exploring. 
 Current there is no command for entering combat, sad times i know.
 
 Or fleeing by using the ![billede](https://github.com/dowonut/tower/assets/72261569/7d25bfdb-92d0-4318-9150-432453baccdd) button.
 
 # Combat itself
-<img align="right" width="30%" src="https://github.com/dowonut/tower/assets/72261569/d389974a-8604-4abd-8568-ab1134b3ff02">
 
-Short form. 
-- You enter combat !
+- You enter combat 
 - you choose who to hit and attack 
 - see results 
 - repeat until win or loss
 
 
 ## with buttons (easier but slower)
+
 After engaging in combat you first choose what enemy you want to attack 
 ![billede](https://github.com/dowonut/tower/assets/72261569/d7021a4c-0bf2-4284-b3cb-d5b8dcfe06a4)
 
@@ -33,6 +34,7 @@ then the outcome of that action will occur
 Then you repeat until you are done
 
 ## with commands (bit harder but fast)
+
 Combat using commands is way faster as you dont have to wait for the UI to update, but you have to know the names of your attacks.
 
 So like before im in a fight again
