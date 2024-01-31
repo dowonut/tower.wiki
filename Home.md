@@ -19,8 +19,11 @@ Ill be using full and short form commands in this guide written like "command (s
 
 ***-explore (-e)***
 
-### What to do
 
+
+
+
+### What to do
 
 you begin by using -begin
 
@@ -36,6 +39,8 @@ You will unlock
 
 Do some more exploring and fight some small slimes.
 The first time you enter combat you will unlock ***-attack (-a), -flee (-f), -enemyinfo (-ei), -status (-st)***
+
+if you want a detailed info about combat go to
 
 You should then travel to the village and explore there until you find some "merchants" ***-travel village (-t v)*** and ***-explore (-e)***
 
@@ -63,6 +68,8 @@ This will also unlock some new commands ***skills (-sk), -traits (-tr), -equipme
 But we needed to see what we can sell, not how much gold we have, so use ***-inventory (-i)*** to see what you have
 
 
-When you have a weapon go back to
+When you have a weapon go back to and destroy those slimes. 
+Keep in mind you can only buy stuff at safe areas.
 
+***have fun***
 
