@@ -14,7 +14,7 @@ There are 4 traits in the game
 
 # Stats
 
-there are 11 stats in the game (currently) and they are all used for different things. More details in (#Formulars n'stuff)
+there are 11 stats in the game (currently) and they are all used for different things. More details in [Formulars n'stuff](https://github.com/dowonut/tower/wiki/Stats-and-Traits#formulars-nstuff)
 
 
 * HP (Health)
