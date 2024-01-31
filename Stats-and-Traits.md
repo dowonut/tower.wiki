@@ -4,16 +4,31 @@ There are 4 traits in the game
 ``Strength, Defense, Arcane, Vitality``
 
 
-**ALL stats are multiplicative**
-so that means that the formular for the bonus is
-formular 1*1.01<sup>x</sup> where is is level of trait
-|   lv | Bonus  |
-| ---: | ------ |
-|    1 | 1%     |
-|   10 | 10,4%  |
-|  100 | 270,5% |
+**ALL stats are additive**
 
-#Stats
+|   lv | Bonus |
+| ---: | ----- |
+|    1 | 1%    |
+|   10 | 10%   |
+|  100 | 100%  |
+
+# Stats
+
+there are 11 stats in the game (currently) and they are all used for different things. More details in (#Formulars n'stuff)
+
+
+* HP (Health)
+* ATK (Attack)
+* MAG (Magic)
+* RES (Resistance)
+* MAG RES (Magic Resistance)
+* SPD (Speed)
+* CR (Critical Rate)
+* CD (Critical Damage)
+* AR (Acute Rate)
+* AD (Acute Damage)
+* AGR (Aggro)
+
 
 
 # Formulars n'stuff
