@@ -1,5 +1,5 @@
-# welcome to the Combat wiki page
-## starting out 
+# Welcome to the Combat wiki page
+## Starting out 
 You level up and get loot from fighting. Though loot can be obtained from exploring it you can not get XP.
 
 What enemies you can fight in your current region can be seen with the _**-region**_ command
