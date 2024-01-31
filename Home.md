@@ -25,22 +25,25 @@ Ill be using full and short form commands in this guide written like "command (s
 
 ### What to do
 
-you begin by using -begin
+- you begin by using -begin
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/a9f0f78b-b180-4a5c-b74a-e99dd61127c4)
 
-After exploring, either by using the button or writing ***-explore (-e)***
+- After exploring, either by using the button or writing ***-explore (-e)***
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/d5e357dc-4860-4829-8a6e-3d432e70078d)
 ![billede](https://github.com/dowonut/tower/assets/72261569/8635412a-f10d-4d6d-9cbb-0779c1d9324c)
 
-You will unlock 
+- You will unlock 
 ***Inventory, region, floor, travel*** commands
 
-Do some more exploring and fight some small slimes.
-The first time you enter combat you will unlock ***-attack (-a), -flee (-f), -enemyinfo (-ei), -status (-st)***
+- The first time you enter combat you will unlock ***-attack (-a), -flee (-f), -enemyinfo (-ei), -status (-st)***
 
-if you want a detailed info about combat go to [combat itself](https://github.com/dowonut/tower/wiki/Combat#combat-itself)
+- You should probably only fight 1 enemy at a time as you dont have a weapon yet, so if there is more than 1 enemy just ***-explore (-e)*** again
+
+- You can use the buttons for fighting, its pretty easy and self explanatory. If you want a detailed info about combat go to [combat itself](https://github.com/dowonut/tower/wiki/Combat#combat-itself)
+
+- Do some more exploring and fight some small slimes.
 
 - You should then travel to the village and explore there until you find some "merchants" ***-travel village (-t v)*** and ***-explore (-e)***
 
