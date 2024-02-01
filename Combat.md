@@ -83,7 +83,7 @@ That means that when your RES is 1000 you take 50% damage
 The different type of attack are 
 - |❙| = single target
 - ❙|❙ = adjacent targets
-- |❙❙| or |❙❙❙| or |❙❙❙❙| or |❙❙❙❙❙| = all targets
+- |❙❙| or |❙❙❙| or |❙❙❙❙| or |❙❙❙❙❙| = all targets (Will change based on number of enemies. 2 will |❙❙| and 4 will be |❙❙❙❙|)
 - [❙] = choose additional target
 
 
