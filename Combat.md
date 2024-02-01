@@ -97,7 +97,12 @@ and
 ![billede](https://github.com/dowonut/tower/assets/72261569/1de8d88d-ded6-45e7-9c3d-c238fe639c1f)
 will attack the main target for 30% ATK and then all targets for 10% ATK
 
-If that was it it would be to eazy. So enemie have RES too
+![billede](https://github.com/dowonut/tower/assets/72261569/bf30ed76-619c-4631-b06e-f075d772860f)
+this is a multi choice hit attack so you can use a 20% ATK attack 3 times, either on the same target or multiple.
+
+If that was it it would be to easy. So enemies have RES too, and the damage they take wont be just the % value of you ATK. you can read about enemies and their strength at [Enemies - wiki page not made yet](https://github.com/dowonut/tower/wiki/Combat/)
+
+**Except** that crits and 
 
 
 
