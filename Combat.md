@@ -92,8 +92,6 @@ And the power of an attack i quite easy to see its the % value standing in the a
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/1bc79407-8d28-485a-b879-3d7c2026136b) So this attack will use 50% of your ATK to damage 1 enemies.
 
-and
-
 ![billede](https://github.com/dowonut/tower/assets/72261569/1de8d88d-ded6-45e7-9c3d-c238fe639c1f)
 will attack the main target for 30% ATK and then all targets for 10% ATK
 
