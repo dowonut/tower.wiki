@@ -26,18 +26,25 @@ After engaging in combat you first choose what enemy you want to attack
 
 then you choose if you want to attack, use magic or something else other
 
+### Attack
+
 ![billede](https://github.com/dowonut/tower/assets/72261569/4e0f5662-5d50-4a77-88ae-43f256798c93)
 
 if you press attack you will be able to choose between your attack and attack
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/7b9d0a77-74a9-4d51-ab80-3ace17c97c1f)
-
+***
+### magic
+***
+### other
+***
 then the outcome of that action will occur
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/3a303a68-f370-48a4-aada-c8e492bc5e8e)
 
 Then you repeat until you are done
 
+***
 ## with commands (bit harder but fast)
 
 Combat using commands is way faster as you dont have to wait for the UI to update, but you have to know the names of your attacks.
@@ -49,9 +56,9 @@ I can use _**-a chop 1**_ to attack the first enemy with the chop attack.
 This is the same as 
 - using the dropdown to select enemy 1, 
 - waiting
-- clicking the _**attack**_ button
+- clicking the ***attack*** button
 - waiting
-- clicking the _**chop**_ button
+- clicking the ***chop*** button
 
 
 # More info about combat 
@@ -59,34 +66,31 @@ This is the same as
 When you fight you have to think about your stats and attack type 
 
 ## Taking damage / Defence
-The amount of damage you take i based on the enemies ATK and your RES.
+The amount of damage you and mobs take i based on ATK and RES.
 
-The damage you take is $enemydamage \times defencemult$
-where defencemult is $1 - \frac{RES}{RES+1000}$.
+The damage taken is $enemydamage \times 1 - \frac{RES}{RES+1000}$
 
-$enemydamage \times 1 - \frac{RES}{RES+1000}$
+That means that when your RES is 1000 you take 50% damage.
 
+So an attack with 100ATK and a RES of 1000 will result in 50DMG taken.
 
-That means that when your RES is 1000 you take 50% damage
-
-|   RES | Damage% | damage frac         | damage frac      1000 |
-| ----: | ------- | ------------------- | --------------------- |
-|     0 | 100%    | $\frac{1}{1}$       | $\frac{1}{1}$         |
-|     1 | 100%    | $\frac{1000}{1001}$ | $\frac{1000}{1001}$   |
-|    10 | 99%     | $\frac{100}{101}$   | $\frac{1000}{1010}$   |
-|   100 | 91%     | $\frac{10}{11}$     | $\frac{1000}{1100}$   |
-|  1000 | 50%     | $\frac{1}{2}$       | $\frac{1000}{2000}$   |
-| 10000 | 9%      | $\frac{1}{11}$      | $\frac{1000}{10000}$  |
+|  RES  | DMG%  |        Frac         |      Frac 1000       | DMG (Rounded) |
+| :---: | :---: | :-----------------: | :------------------: | :-----------: |
+|   0   | 100%  |    $\frac{1}{1}$    | $\frac{1000}{1000}$  |      100      |
+|   1   | 100%  | $\frac{1000}{1001}$ | $\frac{1000}{1001}$  |      100      |
+|  10   |  99%  |  $\frac{100}{101}$  | $\frac{1000}{1010}$  |      99       |
+|  100  |  91%  |   $\frac{10}{11}$   | $\frac{1000}{1100}$  |      91       |
+| 1000  |  50%  |    $\frac{1}{2}$    | $\frac{1000}{2000}$  |      50       |
+| 10000 |  9%   |   $\frac{1}{11}$    | $\frac{1000}{10000}$ |       9       |
 
 
 ## Dealing damage / Attacking
 The different type of attack are 
+
 - |❙| = single target
 - ❙|❙ = adjacent targets
 - |❙❙| or |❙❙❙| or |❙❙❙❙| or |❙❙❙❙❙| = all targets (Will change based on number of enemies. 2 will |❙❙| and 4 will be |❙❙❙❙|)
 - [❙] = choose additional target
-
-
 
 And the power of an attack i quite easy to see its the % value standing in the attack
 
@@ -98,10 +102,12 @@ will attack the main target for 30% ATK and then all targets for 10% ATK
 ![billede](https://github.com/dowonut/tower/assets/72261569/bf30ed76-619c-4631-b06e-f075d772860f)
 this is a multi choice hit attack so you can use a 20% ATK attack 3 times, either on the same target or multiple.
 
-If that was it it would be to easy. So enemies have RES too, and the damage they take wont be just the % value of you ATK. you can read about enemies and their strength at [Enemies - wiki page not made yet](https://github.com/dowonut/tower/wiki/Combat/)
+***
 
-**Except** that crits and 
+If that was it it would be to easy. So enemies have RES too, and the damage they take wont be just the % value of you ATK. You can read about enemies and their strength at [Enemies - wiki page not made yet](https://github.com/dowonut/tower/wiki/Combat/)
 
+***
+**Except** that ***crits*** and ***acute*** are a thing.
 
 
 
@@ -118,17 +124,17 @@ You will get some xp and loot depending on the amount, type and strength of enem
 
 
 ## Loosing
-When you loose an encounter you will **loose 50%** of your currently held money, get sendt back to the **slime fields** and be greeted by 
+When you loose an encounter you will **loose 50%** of your currently held money, get sent back to the **slime fields** and be greeted by 
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/8248c960-b6b6-40e6-bc04-11fe787031bf)
 
 
 # Things you can and can't do in combat
 You can 
-* fight
-* flee
+* Fight
+* Flee
 
 You can't
-* travel
-* buy / sell stuff
-* eat
+* Travel
+* Buy / sell stuff
+* Eat
