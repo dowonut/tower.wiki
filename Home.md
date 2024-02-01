@@ -76,7 +76,7 @@ But we needed to see what we can sell, not how much gold we have, so use ***-inv
 If you dont have 10 gold its back to exploring and killing.
 
 You will also level up and get "trait points"?
-If you want more info about that go to the [traits wiki](https://github.com/dowonut/tower/wiki/Traits)
+If you want more info about that go to the [Stats & Traits wiki](https://github.com/dowonut/tower/wiki/Stats-&-Traits)
 
 When you have a weapon go back to and destroy those slimes. 
 Keep in mind you can only buy stuff at safe areas.
