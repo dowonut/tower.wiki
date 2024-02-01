@@ -1,1 +1,1 @@
-Quick start guide made by Osboz
+All info in the wiki is so far based on the us testers going messing around
