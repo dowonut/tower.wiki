@@ -18,7 +18,7 @@ Or fleeing by using the ![billede](https://github.com/dowonut/tower/assets/72261
 - repeat until win or loss
 
 
-## with buttons (easier but slower)
+## With buttons (easier but slower)
 
 After engaging in combat you first choose what enemy you want to attack 
 
@@ -34,9 +34,9 @@ if you press attack you will be able to choose between your attack and attack
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/7b9d0a77-74a9-4d51-ab80-3ace17c97c1f)
 ***
-### magic
+### Magic
 ***
-### other
+### Other
 ***
 then the outcome of that action will occur
 
@@ -45,7 +45,7 @@ then the outcome of that action will occur
 Then you repeat until you are done
 
 ***
-## with commands (bit harder but fast)
+## With commands (bit harder but fast)
 
 Combat using commands is way faster as you dont have to wait for the UI to update, but you have to know the names of your attacks.
 
@@ -102,16 +102,22 @@ will attack the main target for 30% ATK and then all targets for 10% ATK
 ![billede](https://github.com/dowonut/tower/assets/72261569/bf30ed76-619c-4631-b06e-f075d772860f)
 this is a multi choice hit attack so you can use a 20% ATK attack 3 times, either on the same target or multiple.
 
+**Except** that ***crits*** and ***acute*** are a thing.
+
+***
+
+### Critical attacks
+
+
+***CR*** or **crit rate** determines your chance to perform a critical hit, which deals extra damage equal to your ***CD*** or **crit damage**.
+
+### Acute attack
+
+***AR*** or **AcuteRate** determines your chance to perform an acute hit, which ignores your opponent's RES and MAG RES by a percent equal to your ***AD*** **AcuteDamage**.
+
 ***
 
 If that was it it would be to easy. So enemies have RES too, and the damage they take wont be just the % value of you ATK. You can read about enemies and their strength at [Enemies - wiki page not made yet](https://github.com/dowonut/tower/wiki/Combat/)
-
-***
-**Except** that ***crits*** and ***acute*** are a thing.
-
-
-
-
 
 # Winning and Loosing
 ## Winning 
