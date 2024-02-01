@@ -64,6 +64,9 @@ The amount of damage you take i based on the enemies ATK and your RES.
 The damage you take is $enemydamage \times defencemult$
 where defencemult is $1 - \frac{RES}{RES+1000}$.
 
+$enemydamage \times 1 - \frac{RES}{RES+1000}$
+
+
 That means that when your RES is 1000 you take 50% damage
 
 |   RES | Damage% | damage frac         | damage frac      1000 |
@@ -77,14 +80,17 @@ That means that when your RES is 1000 you take 50% damage
 
 
 ## Dealing damage / Attacking
-The diffrent type of attack are 
+The different type of attack are 
 - |❙| = single target
 - ❙|❙ = adjacent targets
 - |❙❙| or |❙❙❙| or |❙❙❙❙| or |❙❙❙❙❙| = all targets
+- [❙] = choose additional target
+
+
 
 And the power of an attack i quite easy to see its the % value standing in the attack
 
-![billede](https://github.com/dowonut/tower/assets/72261569/1bc79407-8d28-485a-b879-3d7c2026136b) So this attack will use 50% of your ATK to damage 1 enemie.
+![billede](https://github.com/dowonut/tower/assets/72261569/1bc79407-8d28-485a-b879-3d7c2026136b) So this attack will use 50% of your ATK to damage 1 enemies.
 
 and
 
