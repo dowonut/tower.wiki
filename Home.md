@@ -29,18 +29,18 @@ you begin by using -begin
 ![billede](https://github.com/dowonut/tower/assets/72261569/a9f0f78b-b180-4a5c-b74a-e99dd61127c4)
 
 ## so now what?
-You should explore, and after exploring, either by using the button or writing ***-explore (-e)***
+You should explore either by using the button or writing ***-explore (-e)***
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/8635412a-f10d-4d6d-9cbb-0779c1d9324c) 
 
-You will unlock 
+After exploring you will unlock 
 ***Inventory, region, floor, travel*** commands
 
 You will encounter a slime pretty fast, go on FIGHT IT
 
 The first time you enter combat you will unlock ***-attack (-a), -flee (-f), -enemyinfo (-ei), -status (-st)***
 
-You should probably only fight 1 enemy at a time as you dont have a weapon yet, so if there is more than 1 enemy just ***-explore (-e)*** again
+You should probably only fight 1 enemy at a time as you don't have a weapon yet, so if there is more than 1 enemy just ***-explore (-e)*** again
 
 You can use the buttons for fighting, its pretty easy and self explanatory. If you want a detailed info about combat go to [combat itself](https://github.com/dowonut/tower/wiki/Combat#combat-itself)
 
@@ -73,7 +73,7 @@ This will also unlock some new commands ***skills (-sk), -traits (-tr), -equipme
 
 But we needed to see what we can sell, not how much gold we have, so use ***-inventory (-i)*** to see what you have
 
-If you dont have 10 gold its back to exploring and killing.
+If you don't have 10 gold its back to exploring and killing.
 
 You will also level up and get "trait points"?
 If you want more info about that go to the [Stats & Traits wiki](https://github.com/dowonut/tower/wiki/Stats-&-Traits)
