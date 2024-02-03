@@ -28,7 +28,7 @@ you begin by using -begin
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/a9f0f78b-b180-4a5c-b74a-e99dd61127c4)
 
-## so now what?
+## So now what?
 You should explore either by using the button or writing ***-explore (-e)***
 
 ![billede](https://github.com/dowonut/tower/assets/72261569/8635412a-f10d-4d6d-9cbb-0779c1d9324c) 
