@@ -70,7 +70,7 @@ The damage taken is $enemydamage \times 1 - \frac{RES}{RES+1000}$
 
 That means that when your RES is 1000 you take 50% damage.
 
-So an attack with 100ATK and a RES of 1000 will result in 50DMG taken.
+So a 100DMG attacK and on an enemy with 1000RES will result in 50DMG taken.
 
 |  RES  | DMG%  |        Frac         |      Frac 1000       | DMG (Rounded) |
 | :---: | :---: | :-----------------: | :------------------: | :-----------: |
