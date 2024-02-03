@@ -4,9 +4,9 @@ You level up and get loot from fighting. Though loot can be obtained from explor
 
 What enemies you can fight in your current region can be seen with the _**-region**_ command
 
-Combat in Tower is started by, pressing the ![billede](https://github.com/dowonut/tower/assets/72261569/03a64da7-d6ae-4489-9a66-bffac2dfcddc) button after exploring. Or using ***entercombat (ec)***
+Combat in Tower is started by, pressing the ![billede](https://github.com/dowonut/tower/assets/72261569/03a64da7-d6ae-4489-9a66-bffac2dfcddc) button after exploring. Or using ***entercombat***
 
-Or fleeing by using the ![billede](https://github.com/dowonut/tower/assets/72261569/7d25bfdb-92d0-4318-9150-432453baccdd) button.
+Or fleeing by using the ![billede](https://github.com/dowonut/tower/assets/72261569/7d25bfdb-92d0-4318-9150-432453baccdd) button. Or by using ***-flee***
 
 # How to combat
 
