@@ -1,2 +1,6 @@
 # hehe, your mom 
-![billede](https://github.com/dowonut/tower/assets/72261569/39023589-9ba9-4184-ae9a-fa7eb6e5a6a5)
+
+- $V_{SourceSpecial} = 50$
+- $V_{TargetSpecialres} = 100$
+- $V_{BaseChance} = \frac{ V_{SourceSpecial}} { V_{TargetSpecialres}} \times 100$
+- $V_{ActualChance} = \frac{ V_{BaseChance}} { V_{BaseChance}+50} \times 1.5 \times 100$
